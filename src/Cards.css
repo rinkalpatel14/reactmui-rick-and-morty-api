@@ -1,0 +1,67 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.cards {
+    padding: 100px 80px !important;
+}
+
+/* Card Box */
+.card_box {
+    background-color: rgb(60, 62, 68);
+    border-radius: 0.5rem;
+    width: 650px;
+    height: 220px;
+    display: flex;
+    /* overflow: hidden; */
+    box-shadow: rgba(100, 100, 100, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+}
+
+/* Image Box */
+.img_box {
+    width: 100%;
+    max-width: 260px;
+}
+
+/* Image */
+.card_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0.5rem 0 0 0.5rem;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: rgb(255, 152, 0);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .cards {
+        padding: 60px 20px !important;
+    }
+
+    .card_box {
+        flex-direction: column;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .img_box {
+        width: 100%;
+        height: 200px;
+    }
+
+    .card_img {
+        border-radius: 0.5rem 0.5rem 0 0;
+    }
+}
